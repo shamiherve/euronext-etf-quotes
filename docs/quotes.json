@@ -2,33 +2,33 @@
   {
     "isin": "FR0011550185",
     "ticker": "ESE",
-    "price": 34.5593,
+    "price": 34.7128,
     "currency": "EUR",
-    "trade_timestamp": "2026-12-03T14:50:29.437503Z",
-    "update_timestamp": "2026-12-03T18:35:57.959077Z"
+    "trade_timestamp": "2026-12-03T16:35:19.402772Z",
+    "update_timestamp": "2026-12-03T21:00:24.679109Z"
   },
   {
     "isin": "FR0011550193",
     "ticker": "ETZ",
-    "price": 21.685,
+    "price": 21.715,
     "currency": "EUR",
-    "trade_timestamp": "2026-12-03T14:49:29.417342Z",
-    "update_timestamp": "2026-12-03T18:35:57.959077Z"
+    "trade_timestamp": "2026-12-03T16:35:13.220191Z",
+    "update_timestamp": "2026-12-03T21:00:24.679109Z"
   },
   {
     "isin": "FR0013411980",
     "ticker": "PTPXE",
-    "price": 39.82,
+    "price": 39.925,
     "currency": "EUR",
-    "trade_timestamp": "2026-12-03T14:39:30.424041Z",
-    "update_timestamp": "2026-12-03T18:35:57.959077Z"
+    "trade_timestamp": "2026-12-03T16:35:10.584757Z",
+    "update_timestamp": "2026-12-03T21:00:24.679109Z"
   },
   {
     "isin": "FR0013412020",
     "ticker": "PAEEM",
-    "price": 34.62,
+    "price": 34.795,
     "currency": "EUR",
-    "trade_timestamp": "2026-12-03T14:50:38.704494Z",
-    "update_timestamp": "2026-12-03T18:35:57.959077Z"
+    "trade_timestamp": "2026-12-03T16:35:08.049625Z",
+    "update_timestamp": "2026-12-03T21:00:24.679109Z"
   }
 ]
